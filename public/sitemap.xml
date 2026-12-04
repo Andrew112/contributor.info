@@ -209,19 +209,19 @@
     <loc>https://contributor.info/ollama/ollama</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
-    <lastmod>2026-12-02T21:22:34.003Z</lastmod>
+    <lastmod>2026-12-03T00:20:48.649Z</lastmod>
   </url>
   <url>
     <loc>https://contributor.info/ollama/ollama/health</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
-    <lastmod>2026-12-02T21:22:34.003Z</lastmod>
+    <lastmod>2026-12-03T00:20:48.649Z</lastmod>
   </url>
   <url>
     <loc>https://contributor.info/ollama/ollama/distribution</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
-    <lastmod>2026-12-02T21:22:34.003Z</lastmod>
+    <lastmod>2026-12-03T00:20:48.649Z</lastmod>
   </url>
   <url>
     <loc>https://contributor.info/vercel/next.js</loc>
@@ -299,19 +299,19 @@
     <loc>https://contributor.info/anomalyco/opencode</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
-    <lastmod>2026-12-02T21:38:44.959Z</lastmod>
+    <lastmod>2026-12-04T01:36:07.871Z</lastmod>
   </url>
   <url>
     <loc>https://contributor.info/anomalyco/opencode/health</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
-    <lastmod>2026-12-02T21:38:44.959Z</lastmod>
+    <lastmod>2026-12-04T01:36:07.871Z</lastmod>
   </url>
   <url>
     <loc>https://contributor.info/anomalyco/opencode/distribution</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
-    <lastmod>2026-12-02T21:38:44.959Z</lastmod>
+    <lastmod>2026-12-04T01:36:07.871Z</lastmod>
   </url>
   <url>
     <loc>https://contributor.info/vitejs/vite</loc>
@@ -713,19 +713,19 @@
     <loc>https://contributor.info/supabase/realtime</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
-    <lastmod>2026-12-01T04:57:21.108Z</lastmod>
+    <lastmod>2026-12-03T18:14:09.593Z</lastmod>
   </url>
   <url>
     <loc>https://contributor.info/supabase/realtime/health</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
-    <lastmod>2026-12-01T04:57:21.108Z</lastmod>
+    <lastmod>2026-12-03T18:14:09.593Z</lastmod>
   </url>
   <url>
     <loc>https://contributor.info/supabase/realtime/distribution</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
-    <lastmod>2026-12-01T04:57:21.108Z</lastmod>
+    <lastmod>2026-12-03T18:14:09.593Z</lastmod>
   </url>
   <url>
     <loc>https://contributor.info/google/syzkaller</loc>
@@ -749,19 +749,19 @@
     <loc>https://contributor.info/apache/maven</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
-    <lastmod>2026-12-02T11:54:31.854Z</lastmod>
+    <lastmod>2026-12-03T14:49:24.428Z</lastmod>
   </url>
   <url>
     <loc>https://contributor.info/apache/maven/health</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
-    <lastmod>2026-12-02T11:54:31.854Z</lastmod>
+    <lastmod>2026-12-03T14:49:24.428Z</lastmod>
   </url>
   <url>
     <loc>https://contributor.info/apache/maven/distribution</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
-    <lastmod>2026-12-02T11:54:31.854Z</lastmod>
+    <lastmod>2026-12-03T14:49:24.428Z</lastmod>
   </url>
   <url>
     <loc>https://contributor.info/JabRef/jabref</loc>
@@ -875,19 +875,19 @@
     <loc>https://contributor.info/envoyproxy/ai-gateway</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
-    <lastmod>2026-12-01T23:16:07.426Z</lastmod>
+    <lastmod>2026-12-03T10:30:07.020Z</lastmod>
   </url>
   <url>
     <loc>https://contributor.info/envoyproxy/ai-gateway/health</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
-    <lastmod>2026-12-01T23:16:07.426Z</lastmod>
+    <lastmod>2026-12-03T10:30:07.020Z</lastmod>
   </url>
   <url>
     <loc>https://contributor.info/envoyproxy/ai-gateway/distribution</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
-    <lastmod>2026-12-01T23:16:07.426Z</lastmod>
+    <lastmod>2026-12-03T10:30:07.020Z</lastmod>
   </url>
   <url>
     <loc>https://contributor.info/AAChartModel/AAChartCore-Kotlin</loc>
@@ -929,19 +929,19 @@
     <loc>https://contributor.info/osmlab/name-suggestion-index</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
-    <lastmod>2026-12-02T06:19:04.248Z</lastmod>
+    <lastmod>2026-12-03T14:48:22.750Z</lastmod>
   </url>
   <url>
     <loc>https://contributor.info/osmlab/name-suggestion-index/health</loc>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
-    <lastmod>2026-12-02T06:19:04.248Z</lastmod>
+    <lastmod>2026-12-03T14:48:22.750Z</lastmod>
   </url>
   <url>
     <loc>https://contributor.info/osmlab/name-suggestion-index/distribution</loc>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
-    <lastmod>2026-12-02T06:19:04.248Z</lastmod>
+    <lastmod>2026-12-03T14:48:22.750Z</lastmod>
   </url>
   <url>
     <loc>https://contributor.info/zuplo/zudoku</loc>
@@ -983,19 +983,19 @@
     <loc>https://contributor.info/terrapkg/packages</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
-    <lastmod>2026-12-02T13:22:51.271Z</lastmod>
+    <lastmod>2026-12-03T04:27:39.222Z</lastmod>
   </url>
   <url>
     <loc>https://contributor.info/terrapkg/packages/health</loc>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
-    <lastmod>2026-12-02T13:22:51.271Z</lastmod>
+    <lastmod>2026-12-03T04:27:39.222Z</lastmod>
   </url>
   <url>
     <loc>https://contributor.info/terrapkg/packages/distribution</loc>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
-    <lastmod>2026-12-02T13:22:51.271Z</lastmod>
+    <lastmod>2026-12-03T04:27:39.222Z</lastmod>
   </url>
   <url>
     <loc>https://contributor.info/papercomputeco/stereOS</loc>
@@ -1115,7 +1115,7 @@
     <loc>https://contributor.info/mautic/user-documentation</loc>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
-    <lastmod>2026-12-01T08:11:33.747Z</lastmod>
+    <lastmod>2026-12-03T06:36:33.936Z</lastmod>
   </url>
   <url>
     <loc>https://contributor.info/devanshi14malhotra/GitCanvas</loc>
