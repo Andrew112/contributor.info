@@ -42,19 +42,30 @@
         <news:name>Contributor.info</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-09T09:42:25.845Z</news:publication_date>
+      <news:publication_date>2026-12-10T13:16:02.338Z</news:publication_date>
       <news:title>anomalyco/opencode - Contributor Updates</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://contributor.info/TanStack/table</loc>
+    <loc>https://contributor.info/ziglang/zig</loc>
     <news:news>
       <news:publication>
         <news:name>Contributor.info</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-08T02:39:26.267Z</news:publication_date>
-      <news:title>TanStack/table - Contributor Updates</news:title>
+      <news:publication_date>2026-12-10T06:56:50.984Z</news:publication_date>
+      <news:title>ziglang/zig - Contributor Updates</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://contributor.info/continuedev/continue</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Contributor.info</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T15:05:12.688Z</news:publication_date>
+      <news:title>continuedev/continue - Contributor Updates</news:title>
     </news:news>
   </url>
   <url>
@@ -64,7 +75,7 @@
         <news:name>Contributor.info</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-08T18:52:51.285Z</news:publication_date>
+      <news:publication_date>2026-12-10T10:58:11.954Z</news:publication_date>
       <news:title>agent0ai/agent-zero - Contributor Updates</news:title>
     </news:news>
   </url>
@@ -75,7 +86,7 @@
         <news:name>Contributor.info</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-09T10:19:51.821Z</news:publication_date>
+      <news:publication_date>2026-12-10T10:17:13.624Z</news:publication_date>
       <news:title>supabase/realtime - Contributor Updates</news:title>
     </news:news>
   </url>
@@ -97,7 +108,7 @@
         <news:name>Contributor.info</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-08T22:21:50.731Z</news:publication_date>
+      <news:publication_date>2026-12-10T11:43:25.395Z</news:publication_date>
       <news:title>envoyproxy/ai-gateway - Contributor Updates</news:title>
     </news:news>
   </url>
@@ -108,8 +119,19 @@
         <news:name>Contributor.info</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-09T07:42:43.193Z</news:publication_date>
+      <news:publication_date>2026-12-10T05:22:15.643Z</news:publication_date>
       <news:title>osmlab/name-suggestion-index - Contributor Updates</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://contributor.info/OpenSource-Communities/intro</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Contributor.info</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T15:03:22.796Z</news:publication_date>
+      <news:title>OpenSource-Communities/intro - Contributor Updates</news:title>
     </news:news>
   </url>
   <url>
@@ -119,7 +141,7 @@
         <news:name>Contributor.info</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-09T05:24:16.655Z</news:publication_date>
+      <news:publication_date>2026-12-09T23:46:41.812Z</news:publication_date>
       <news:title>terrapkg/packages - Contributor Updates</news:title>
     </news:news>
   </url>
@@ -130,7 +152,7 @@
         <news:name>Contributor.info</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-08T03:29:07.532Z</news:publication_date>
+      <news:publication_date>2026-12-10T14:44:13.113Z</news:publication_date>
       <news:title>mautic/user-documentation - Contributor Updates</news:title>
     </news:news>
   </url>
