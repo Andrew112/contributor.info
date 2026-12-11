@@ -299,19 +299,19 @@
     <loc>https://contributor.info/anomalyco/opencode</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
-    <lastmod>2026-12-10T13:16:02.338Z</lastmod>
+    <lastmod>2026-12-11T17:40:06.838Z</lastmod>
   </url>
   <url>
     <loc>https://contributor.info/anomalyco/opencode/health</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
-    <lastmod>2026-12-10T13:16:02.338Z</lastmod>
+    <lastmod>2026-12-11T17:40:06.838Z</lastmod>
   </url>
   <url>
     <loc>https://contributor.info/anomalyco/opencode/distribution</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
-    <lastmod>2026-12-10T13:16:02.338Z</lastmod>
+    <lastmod>2026-12-11T17:40:06.838Z</lastmod>
   </url>
   <url>
     <loc>https://contributor.info/vitejs/vite</loc>
@@ -569,19 +569,19 @@
     <loc>https://contributor.info/argoproj/argo-cd</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
-    <lastmod>2026-11-07T06:00:20.108Z</lastmod>
+    <lastmod>2026-12-11T04:21:00.008Z</lastmod>
   </url>
   <url>
     <loc>https://contributor.info/argoproj/argo-cd/health</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
-    <lastmod>2026-11-07T06:00:20.108Z</lastmod>
+    <lastmod>2026-12-11T04:21:00.008Z</lastmod>
   </url>
   <url>
     <loc>https://contributor.info/argoproj/argo-cd/distribution</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
-    <lastmod>2026-11-07T06:00:20.108Z</lastmod>
+    <lastmod>2026-12-11T04:21:00.008Z</lastmod>
   </url>
   <url>
     <loc>https://contributor.info/pgvector/pgvector</loc>
@@ -713,19 +713,19 @@
     <loc>https://contributor.info/supabase/realtime</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
-    <lastmod>2026-12-10T10:17:13.624Z</lastmod>
+    <lastmod>2026-12-11T04:58:36.325Z</lastmod>
   </url>
   <url>
     <loc>https://contributor.info/supabase/realtime/health</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
-    <lastmod>2026-12-10T10:17:13.624Z</lastmod>
+    <lastmod>2026-12-11T04:58:36.325Z</lastmod>
   </url>
   <url>
     <loc>https://contributor.info/supabase/realtime/distribution</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
-    <lastmod>2026-12-10T10:17:13.624Z</lastmod>
+    <lastmod>2026-12-11T04:58:36.325Z</lastmod>
   </url>
   <url>
     <loc>https://contributor.info/google/syzkaller</loc>
@@ -749,19 +749,19 @@
     <loc>https://contributor.info/apache/maven</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
-    <lastmod>2026-12-09T09:15:39.200Z</lastmod>
+    <lastmod>2026-12-10T22:35:12.920Z</lastmod>
   </url>
   <url>
     <loc>https://contributor.info/apache/maven/health</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
-    <lastmod>2026-12-09T09:15:39.200Z</lastmod>
+    <lastmod>2026-12-10T22:35:12.920Z</lastmod>
   </url>
   <url>
     <loc>https://contributor.info/apache/maven/distribution</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
-    <lastmod>2026-12-09T09:15:39.200Z</lastmod>
+    <lastmod>2026-12-10T22:35:12.920Z</lastmod>
   </url>
   <url>
     <loc>https://contributor.info/JabRef/jabref</loc>
@@ -875,19 +875,19 @@
     <loc>https://contributor.info/envoyproxy/ai-gateway</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
-    <lastmod>2026-12-10T11:43:25.395Z</lastmod>
+    <lastmod>2026-12-11T11:43:30.429Z</lastmod>
   </url>
   <url>
     <loc>https://contributor.info/envoyproxy/ai-gateway/health</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
-    <lastmod>2026-12-10T11:43:25.395Z</lastmod>
+    <lastmod>2026-12-11T11:43:30.429Z</lastmod>
   </url>
   <url>
     <loc>https://contributor.info/envoyproxy/ai-gateway/distribution</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
-    <lastmod>2026-12-10T11:43:25.395Z</lastmod>
+    <lastmod>2026-12-11T11:43:30.429Z</lastmod>
   </url>
   <url>
     <loc>https://contributor.info/AAChartModel/AAChartCore-Kotlin</loc>
@@ -929,19 +929,19 @@
     <loc>https://contributor.info/osmlab/name-suggestion-index</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
-    <lastmod>2026-12-10T05:22:15.643Z</lastmod>
+    <lastmod>2026-12-11T06:42:44.094Z</lastmod>
   </url>
   <url>
     <loc>https://contributor.info/osmlab/name-suggestion-index/health</loc>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
-    <lastmod>2026-12-10T05:22:15.643Z</lastmod>
+    <lastmod>2026-12-11T06:42:44.094Z</lastmod>
   </url>
   <url>
     <loc>https://contributor.info/osmlab/name-suggestion-index/distribution</loc>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
-    <lastmod>2026-12-10T05:22:15.643Z</lastmod>
+    <lastmod>2026-12-11T06:42:44.094Z</lastmod>
   </url>
   <url>
     <loc>https://contributor.info/OpenSource-Communities/intro</loc>
@@ -1001,19 +1001,19 @@
     <loc>https://contributor.info/terrapkg/packages</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
-    <lastmod>2026-12-09T23:46:41.812Z</lastmod>
+    <lastmod>2026-12-11T09:13:42.356Z</lastmod>
   </url>
   <url>
     <loc>https://contributor.info/terrapkg/packages/health</loc>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
-    <lastmod>2026-12-09T23:46:41.812Z</lastmod>
+    <lastmod>2026-12-11T09:13:42.356Z</lastmod>
   </url>
   <url>
     <loc>https://contributor.info/terrapkg/packages/distribution</loc>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
-    <lastmod>2026-12-09T23:46:41.812Z</lastmod>
+    <lastmod>2026-12-11T09:13:42.356Z</lastmod>
   </url>
   <url>
     <loc>https://contributor.info/papercomputeco/stereOS</loc>
@@ -1133,7 +1133,7 @@
     <loc>https://contributor.info/mautic/user-documentation</loc>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
-    <lastmod>2026-12-10T14:44:13.113Z</lastmod>
+    <lastmod>2026-12-10T23:25:50.334Z</lastmod>
   </url>
   <url>
     <loc>https://contributor.info/devanshi14malhotra/GitCanvas</loc>
