@@ -3,25 +3,36 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   
   <url>
+    <loc>https://contributor.info/react/react</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Contributor.info</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T15:42:33.894Z</news:publication_date>
+      <news:title>react/react - Contributor Updates</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://contributor.info/anomalyco/opencode</loc>
     <news:news>
       <news:publication>
         <news:name>Contributor.info</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-13T10:44:41.108Z</news:publication_date>
+      <news:publication_date>2026-12-14T15:06:28.209Z</news:publication_date>
       <news:title>anomalyco/opencode - Contributor Updates</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://contributor.info/etcd-io/etcd</loc>
+    <loc>https://contributor.info/punkpeye/awesome-mcp-servers</loc>
     <news:news>
       <news:publication>
         <news:name>Contributor.info</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-11T19:22:29.870Z</news:publication_date>
-      <news:title>etcd-io/etcd - Contributor Updates</news:title>
+      <news:publication_date>2026-12-13T23:35:06.943Z</news:publication_date>
+      <news:title>punkpeye/awesome-mcp-servers - Contributor Updates</news:title>
     </news:news>
   </url>
   <url>
@@ -31,19 +42,19 @@
         <news:name>Contributor.info</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-12T23:22:26.064Z</news:publication_date>
+      <news:publication_date>2026-12-14T06:31:52.952Z</news:publication_date>
       <news:title>TanStack/table - Contributor Updates</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://contributor.info/argoproj/argo-cd</loc>
+    <loc>https://contributor.info/pgvector/pgvector</loc>
     <news:news>
       <news:publication>
         <news:name>Contributor.info</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-12T02:09:06.312Z</news:publication_date>
-      <news:title>argoproj/argo-cd - Contributor Updates</news:title>
+      <news:publication_date>2026-12-13T19:15:55.422Z</news:publication_date>
+      <news:title>pgvector/pgvector - Contributor Updates</news:title>
     </news:news>
   </url>
   <url>
@@ -75,7 +86,7 @@
         <news:name>Contributor.info</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-11T18:22:57.413Z</news:publication_date>
+      <news:publication_date>2026-12-14T01:31:52.969Z</news:publication_date>
       <news:title>supabase/realtime - Contributor Updates</news:title>
     </news:news>
   </url>
@@ -86,7 +97,7 @@
         <news:name>Contributor.info</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-13T00:45:02.221Z</news:publication_date>
+      <news:publication_date>2026-12-14T02:21:35.333Z</news:publication_date>
       <news:title>apache/maven - Contributor Updates</news:title>
     </news:news>
   </url>
@@ -97,7 +108,7 @@
         <news:name>Contributor.info</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-13T00:32:38.500Z</news:publication_date>
+      <news:publication_date>2026-12-13T22:01:19.611Z</news:publication_date>
       <news:title>envoyproxy/ai-gateway - Contributor Updates</news:title>
     </news:news>
   </url>
@@ -108,7 +119,7 @@
         <news:name>Contributor.info</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-13T03:19:20.223Z</news:publication_date>
+      <news:publication_date>2026-12-13T23:18:14.038Z</news:publication_date>
       <news:title>osmlab/name-suggestion-index - Contributor Updates</news:title>
     </news:news>
   </url>

@@ -119,19 +119,19 @@
     <loc>https://contributor.info/react/react</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
-    <lastmod>2026-12-09T08:48:38.733Z</lastmod>
+    <lastmod>2026-12-14T15:42:33.894Z</lastmod>
   </url>
   <url>
     <loc>https://contributor.info/react/react/health</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
-    <lastmod>2026-12-09T08:48:38.733Z</lastmod>
+    <lastmod>2026-12-14T15:42:33.894Z</lastmod>
   </url>
   <url>
     <loc>https://contributor.info/react/react/distribution</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
-    <lastmod>2026-12-09T08:48:38.733Z</lastmod>
+    <lastmod>2026-12-14T15:42:33.894Z</lastmod>
   </url>
   <url>
     <loc>https://contributor.info/torvalds/linux</loc>
@@ -299,19 +299,19 @@
     <loc>https://contributor.info/anomalyco/opencode</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
-    <lastmod>2026-12-13T10:44:41.108Z</lastmod>
+    <lastmod>2026-12-14T15:06:28.209Z</lastmod>
   </url>
   <url>
     <loc>https://contributor.info/anomalyco/opencode/health</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
-    <lastmod>2026-12-13T10:44:41.108Z</lastmod>
+    <lastmod>2026-12-14T15:06:28.209Z</lastmod>
   </url>
   <url>
     <loc>https://contributor.info/anomalyco/opencode/distribution</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
-    <lastmod>2026-12-13T10:44:41.108Z</lastmod>
+    <lastmod>2026-12-14T15:06:28.209Z</lastmod>
   </url>
   <url>
     <loc>https://contributor.info/vitejs/vite</loc>
@@ -335,19 +335,19 @@
     <loc>https://contributor.info/punkpeye/awesome-mcp-servers</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
-    <lastmod>2026-11-11T15:49:28.693Z</lastmod>
+    <lastmod>2026-12-13T23:35:06.943Z</lastmod>
   </url>
   <url>
     <loc>https://contributor.info/punkpeye/awesome-mcp-servers/health</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
-    <lastmod>2026-11-11T15:49:28.693Z</lastmod>
+    <lastmod>2026-12-13T23:35:06.943Z</lastmod>
   </url>
   <url>
     <loc>https://contributor.info/punkpeye/awesome-mcp-servers/distribution</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
-    <lastmod>2026-11-11T15:49:28.693Z</lastmod>
+    <lastmod>2026-12-13T23:35:06.943Z</lastmod>
   </url>
   <url>
     <loc>https://contributor.info/appwrite/appwrite</loc>
@@ -497,19 +497,19 @@
     <loc>https://contributor.info/TanStack/table</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
-    <lastmod>2026-12-12T23:22:26.064Z</lastmod>
+    <lastmod>2026-12-14T06:31:52.952Z</lastmod>
   </url>
   <url>
     <loc>https://contributor.info/TanStack/table/health</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
-    <lastmod>2026-12-12T23:22:26.064Z</lastmod>
+    <lastmod>2026-12-14T06:31:52.952Z</lastmod>
   </url>
   <url>
     <loc>https://contributor.info/TanStack/table/distribution</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
-    <lastmod>2026-12-12T23:22:26.064Z</lastmod>
+    <lastmod>2026-12-14T06:31:52.952Z</lastmod>
   </url>
   <url>
     <loc>https://contributor.info/atuinsh/atuin</loc>
@@ -587,19 +587,19 @@
     <loc>https://contributor.info/pgvector/pgvector</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
-    <lastmod>2026-11-27T01:08:49.791Z</lastmod>
+    <lastmod>2026-12-13T19:15:55.422Z</lastmod>
   </url>
   <url>
     <loc>https://contributor.info/pgvector/pgvector/health</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
-    <lastmod>2026-11-27T01:08:49.791Z</lastmod>
+    <lastmod>2026-12-13T19:15:55.422Z</lastmod>
   </url>
   <url>
     <loc>https://contributor.info/pgvector/pgvector/distribution</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
-    <lastmod>2026-11-27T01:08:49.791Z</lastmod>
+    <lastmod>2026-12-13T19:15:55.422Z</lastmod>
   </url>
   <url>
     <loc>https://contributor.info/better-auth/better-auth</loc>
@@ -713,19 +713,19 @@
     <loc>https://contributor.info/supabase/realtime</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
-    <lastmod>2026-12-11T18:22:57.413Z</lastmod>
+    <lastmod>2026-12-14T01:31:52.969Z</lastmod>
   </url>
   <url>
     <loc>https://contributor.info/supabase/realtime/health</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
-    <lastmod>2026-12-11T18:22:57.413Z</lastmod>
+    <lastmod>2026-12-14T01:31:52.969Z</lastmod>
   </url>
   <url>
     <loc>https://contributor.info/supabase/realtime/distribution</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
-    <lastmod>2026-12-11T18:22:57.413Z</lastmod>
+    <lastmod>2026-12-14T01:31:52.969Z</lastmod>
   </url>
   <url>
     <loc>https://contributor.info/google/syzkaller</loc>
@@ -749,19 +749,19 @@
     <loc>https://contributor.info/apache/maven</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
-    <lastmod>2026-12-13T00:45:02.221Z</lastmod>
+    <lastmod>2026-12-14T02:21:35.333Z</lastmod>
   </url>
   <url>
     <loc>https://contributor.info/apache/maven/health</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
-    <lastmod>2026-12-13T00:45:02.221Z</lastmod>
+    <lastmod>2026-12-14T02:21:35.333Z</lastmod>
   </url>
   <url>
     <loc>https://contributor.info/apache/maven/distribution</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
-    <lastmod>2026-12-13T00:45:02.221Z</lastmod>
+    <lastmod>2026-12-14T02:21:35.333Z</lastmod>
   </url>
   <url>
     <loc>https://contributor.info/JabRef/jabref</loc>
@@ -875,19 +875,19 @@
     <loc>https://contributor.info/envoyproxy/ai-gateway</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
-    <lastmod>2026-12-13T00:32:38.500Z</lastmod>
+    <lastmod>2026-12-13T22:01:19.611Z</lastmod>
   </url>
   <url>
     <loc>https://contributor.info/envoyproxy/ai-gateway/health</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
-    <lastmod>2026-12-13T00:32:38.500Z</lastmod>
+    <lastmod>2026-12-13T22:01:19.611Z</lastmod>
   </url>
   <url>
     <loc>https://contributor.info/envoyproxy/ai-gateway/distribution</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
-    <lastmod>2026-12-13T00:32:38.500Z</lastmod>
+    <lastmod>2026-12-13T22:01:19.611Z</lastmod>
   </url>
   <url>
     <loc>https://contributor.info/AAChartModel/AAChartCore-Kotlin</loc>
@@ -929,19 +929,19 @@
     <loc>https://contributor.info/osmlab/name-suggestion-index</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
-    <lastmod>2026-12-13T03:19:20.223Z</lastmod>
+    <lastmod>2026-12-13T23:18:14.038Z</lastmod>
   </url>
   <url>
     <loc>https://contributor.info/osmlab/name-suggestion-index/health</loc>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
-    <lastmod>2026-12-13T03:19:20.223Z</lastmod>
+    <lastmod>2026-12-13T23:18:14.038Z</lastmod>
   </url>
   <url>
     <loc>https://contributor.info/osmlab/name-suggestion-index/distribution</loc>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
-    <lastmod>2026-12-13T03:19:20.223Z</lastmod>
+    <lastmod>2026-12-13T23:18:14.038Z</lastmod>
   </url>
   <url>
     <loc>https://contributor.info/OpenSource-Communities/intro</loc>
