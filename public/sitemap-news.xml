@@ -20,7 +20,7 @@
         <news:name>Contributor.info</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-31T07:53:07.245Z</news:publication_date>
+      <news:publication_date>2027-01-01T03:18:12.753Z</news:publication_date>
       <news:title>ollama/ollama - Contributor Updates</news:title>
     </news:news>
   </url>
@@ -31,7 +31,7 @@
         <news:name>Contributor.info</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-31T03:34:28.901Z</news:publication_date>
+      <news:publication_date>2027-01-01T09:24:17.277Z</news:publication_date>
       <news:title>anomalyco/opencode - Contributor Updates</news:title>
     </news:news>
   </url>
@@ -64,7 +64,7 @@
         <news:name>Contributor.info</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-31T00:27:58.570Z</news:publication_date>
+      <news:publication_date>2027-01-01T07:32:47.527Z</news:publication_date>
       <news:title>vercel/ai - Contributor Updates</news:title>
     </news:news>
   </url>
@@ -130,19 +130,19 @@
         <news:name>Contributor.info</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-30T22:46:30.536Z</news:publication_date>
+      <news:publication_date>2027-01-01T02:43:21.550Z</news:publication_date>
       <news:title>terrapkg/packages - Contributor Updates</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://contributor.info/mautic/user-documentation</loc>
+    <loc>https://contributor.info/theopenlane/core</loc>
     <news:news>
       <news:publication>
         <news:name>Contributor.info</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-30T01:07:28.975Z</news:publication_date>
-      <news:title>mautic/user-documentation - Contributor Updates</news:title>
+      <news:publication_date>2026-12-31T22:07:42.504Z</news:publication_date>
+      <news:title>theopenlane/core - Contributor Updates</news:title>
     </news:news>
   </url>
 </urlset>
